@@ -7,5 +7,5 @@ Simfony,
 Swagger,
 Git,
 PostgreSQL,
-PHPunit
+PHPunit.
 
